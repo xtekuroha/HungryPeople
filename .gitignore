@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration and secrets - never commit
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+secrets.properties
+
+# Android Studio / IntelliJ state
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Kotlin incremental caches
+.kotlin/
+
+# Logs, crash dumps and profiling output
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+lint-results*.html
+lint-results*.xml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

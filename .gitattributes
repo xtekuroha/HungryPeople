@@ -1,0 +1,7 @@
+# Normalize text files for diffs; specific wrapper rules below take precedence.
+* text=auto
+
+# Keep the Gradle wrapper usable on every platform and in the Git index.
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+gradle/wrapper/gradle-wrapper.jar binary
